@@ -3370,7 +3370,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "CHZ-KRW",
@@ -5589,7 +5590,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "FARTCOIN-USDT",
@@ -6617,7 +6619,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "GLM-KRW",
@@ -7312,7 +7315,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "IDRX-USDT",
@@ -7942,7 +7946,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "JST-USDT",
@@ -8942,7 +8947,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "KRWO-USDT",
@@ -10656,7 +10662,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "NEAR-KRW",
@@ -14033,7 +14040,8 @@
         }
       }
     ],
-    "feedDataFreshness": 60000
+    "feedDataFreshness": 60000,
+    "frozenAfter": 900000
   },
   {
     "name": "SHIB-KRW",
