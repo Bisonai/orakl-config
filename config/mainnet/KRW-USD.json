@@ -4,6 +4,7 @@
   "aggregateInterval": 400,
   "submitInterval": 15000,
   "feedDataFreshness": 60000,
+  "frozenAfter": 900000,
   "feeds": [
     {
       "name": "yahoo:KRW-USD",
