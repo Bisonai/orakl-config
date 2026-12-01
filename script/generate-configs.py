@@ -55,10 +55,10 @@ filter_outs = {
     # dead/not listed/delisted (2026-11-20)
     "crypto": ["arusdt", "achusdt", "hotusdt"],
     "xt": ["coreusdt", "roseusdt", "superusdt"],
-    "kucoin": ["tusdusdt", "usdeusdt"],
+    "kucoin": ["tusdusdt", "usdeusdt", "xmrusdt"],
     "kraken": ["algousdt", "berausdt", "bnbusdt", "manausdt", "melaniausdt",
                "penguusdt", "shibusdt", "usdeusdt", "virtualusdt", "xtzusdt"],
-    "coinbase": ["atomusdt", "dogeusdt", "dotusdt", "qntusdt", "shibusdt", "xrpusdt"],
+    "coinbase": ["atomusdt", "avaxusdt", "dogeusdt", "dotusdt", "qntusdt", "shibusdt", "xrpusdt"],
     # lbank mask_usdt is a different token; MASK-USDT uses base MASK2
     # (mask2_usdt, #270). A --replace run drops that source; re-add it by hand.
     "lbank": ["maskusdt"],
