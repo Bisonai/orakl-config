@@ -1511,15 +1511,6 @@
         }
       },
       {
-        "name": "coinbase-wss:AVAX-USDT",
-        "definition": {
-          "type": "wss",
-          "provider": "coinbase",
-          "base": "AVAX",
-          "quote": "USDT"
-        }
-      },
-      {
         "name": "kucoin-wss:AVAX-USDT",
         "definition": {
           "type": "wss",
@@ -7247,34 +7238,6 @@
             {
               "function": "PARSE",
               "args": ["data", "amount"]
-            },
-            {
-              "function": "DIVFROM",
-              "args": 1
-            }
-          ]
-        }
-      },
-      {
-        "name": "cnbc:IDR-USD",
-        "definition": {
-          "url": "https://quote.cnbc.com/quote-html-webservice/quote.htm?symbols=IDR%3D&output=json&partnerId=2&requestMethod=quick&noform=1",
-          "headers": {
-            "Content-Type": "application/json"
-          },
-          "method": "GET",
-          "reducers": [
-            {
-              "function": "PARSE",
-              "args": ["QuickQuoteResult", "QuickQuote"]
-            },
-            {
-              "function": "INDEX",
-              "args": 0
-            },
-            {
-              "function": "PARSE",
-              "args": ["last"]
             },
             {
               "function": "DIVFROM",
@@ -17720,15 +17683,6 @@
     "submitInterval": 60000,
     "priceSource": "mid",
     "feeds": [
-      {
-        "name": "kucoin-wss:XMR-USDT",
-        "definition": {
-          "type": "wss",
-          "provider": "kucoin",
-          "base": "XMR",
-          "quote": "USDT"
-        }
-      },
       {
         "name": "btse-wss:XMR-USDT",
         "definition": {

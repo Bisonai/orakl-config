@@ -269,7 +269,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 
 ## Kairos
 
-235 pairs, 1756 feeds.
+235 pairs, 1753 feeds.
 
 | pair | sources | fetchInterval | aggregateInterval | submitInterval |
 | --- | --- | ---: | ---: | ---: |
@@ -294,7 +294,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [ATOM-USDT](config/kairos/ATOM-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
 | [AUCTION-KRW](config/kairos/AUCTION-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [AVAX-KRW](config/kairos/AVAX-KRW.json) | bithumb, coinone, upbit | 2000 | 400 | 60000 |
-| [AVAX-USDT](config/kairos/AVAX-USDT.json) | binance, bingx, bitget, btse, bybit, coinbase, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
+| [AVAX-USDT](config/kairos/AVAX-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
 | [AVL-USDT](config/kairos/AVL-USDT.json) | bybit, gateio | 2000 | 400 | 60000 |
 | [AWE-KRW](config/kairos/AWE-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [AXL-USDT](config/kairos/AXL-USDT.json) | binance, bitget, bybit, crypto, orangex, xt | 2000 | 400 | 60000 |
@@ -366,7 +366,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [HNT-USDT](config/kairos/HNT-USDT.json) | bitget, bybit, crypto, gateio, kucoin, mexc, orangex, xt | 2000 | 400 | 60000 |
 | [HOT-USDT](config/kairos/HOT-USDT.json) | binance, bingx, gateio, huobi, lbank, mexc | 2000 | 400 | 60000 |
 | [HYPE-USDT](config/kairos/HYPE-USDT.json) | binance, bingx, bitget, bybit, gateio, kucoin, lbank, mexc, okx, xt | 2000 | 400 | 60000 |
-| [IDR-USD](config/kairos/IDR-USD.json) | binance, cnbc, coinbase, wise | 10000 | 400 | 60000 |
+| [IDR-USD](config/kairos/IDR-USD.json) | binance, coinbase, wise | 10000 | 400 | 60000 |
 | [IDRP-USDT](config/kairos/IDRP-USDT.json) | DragonSwap | 2000 | 400 | 60000 |
 | [IDRX-USDT](config/kairos/IDRX-USDT.json) | DragonSwap, PancakeSwap, UniswapV3 | 2000 | 400 | 60000 |
 | [IMX-KRW](config/kairos/IMX-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
@@ -495,7 +495,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [XCN-USDT](config/kairos/XCN-USDT.json) | bingx, gateio, huobi, kucoin, lbank, xt | 2000 | 400 | 60000 |
 | [XEC-KRW](config/kairos/XEC-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [XLM-KRW](config/kairos/XLM-KRW.json) | bithumb, coinone, korbit, upbit | 2000 | 400 | 60000 |
-| [XMR-USDT](config/kairos/XMR-USDT.json) | btse, kraken, kucoin, xt | 2000 | 400 | 60000 |
+| [XMR-USDT](config/kairos/XMR-USDT.json) | btse, kraken, xt | 2000 | 400 | 60000 |
 | [XRP-KRW](config/kairos/XRP-KRW.json) | bithumb, coinone, korbit, upbit | 2000 | 400 | 60000 |
 | [XRP-USDT](config/kairos/XRP-USDT.json) | binance, bingx, bitget, bitstamp, btse, bybit, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
 | [XTZ-USDT](config/kairos/XTZ-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kucoin, lbank, mexc, okx, xt | 2000 | 400 | 60000 |
