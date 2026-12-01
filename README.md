@@ -27,7 +27,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 
 ## Mainnet
 
-235 pairs, 1756 feeds.
+235 pairs, 1753 feeds.
 
 | pair | sources | fetchInterval | aggregateInterval | submitInterval |
 | --- | --- | ---: | ---: | ---: |
@@ -52,7 +52,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [ATOM-USDT](config/mainnet/ATOM-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
 | [AUCTION-KRW](config/mainnet/AUCTION-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [AVAX-KRW](config/mainnet/AVAX-KRW.json) | bithumb, coinone, upbit | 2000 | 400 | 60000 |
-| [AVAX-USDT](config/mainnet/AVAX-USDT.json) | binance, bingx, bitget, btse, bybit, coinbase, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
+| [AVAX-USDT](config/mainnet/AVAX-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
 | [AVL-USDT](config/mainnet/AVL-USDT.json) | bybit, gateio | 2000 | 400 | 60000 |
 | [AWE-KRW](config/mainnet/AWE-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [AXL-USDT](config/mainnet/AXL-USDT.json) | binance, bitget, bybit, crypto, orangex, xt | 2000 | 400 | 60000 |
@@ -124,7 +124,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [HNT-USDT](config/mainnet/HNT-USDT.json) | bitget, bybit, crypto, gateio, kucoin, mexc, orangex, xt | 2000 | 400 | 60000 |
 | [HOT-USDT](config/mainnet/HOT-USDT.json) | binance, bingx, gateio, huobi, lbank, mexc | 2000 | 400 | 60000 |
 | [HYPE-USDT](config/mainnet/HYPE-USDT.json) | binance, bingx, bitget, bybit, gateio, kucoin, lbank, mexc, okx, xt | 2000 | 400 | 60000 |
-| [IDR-USD](config/mainnet/IDR-USD.json) | binance, cnbc, coinbase, wise | 10000 | 400 | 60000 |
+| [IDR-USD](config/mainnet/IDR-USD.json) | binance, coinbase, wise | 10000 | 400 | 60000 |
 | [IDRP-USDT](config/mainnet/IDRP-USDT.json) | DragonSwap | 2000 | 400 | 60000 |
 | [IDRX-USDT](config/mainnet/IDRX-USDT.json) | DragonSwap, PancakeSwap, UniswapV3 | 2000 | 400 | 60000 |
 | [IMX-KRW](config/mainnet/IMX-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
@@ -253,7 +253,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [XCN-USDT](config/mainnet/XCN-USDT.json) | bingx, gateio, huobi, kucoin, lbank, xt | 2000 | 400 | 60000 |
 | [XEC-KRW](config/mainnet/XEC-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [XLM-KRW](config/mainnet/XLM-KRW.json) | bithumb, coinone, korbit, upbit | 2000 | 400 | 60000 |
-| [XMR-USDT](config/mainnet/XMR-USDT.json) | btse, kraken, kucoin, xt | 2000 | 400 | 60000 |
+| [XMR-USDT](config/mainnet/XMR-USDT.json) | btse, kraken, xt | 2000 | 400 | 60000 |
 | [XRP-KRW](config/mainnet/XRP-KRW.json) | bithumb, coinone, korbit, upbit | 2000 | 400 | 60000 |
 | [XRP-USDT](config/mainnet/XRP-USDT.json) | binance, bingx, bitget, bitstamp, btse, bybit, crypto, gateio, huobi, kraken, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 15000 |
 | [XTZ-USDT](config/mainnet/XTZ-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kucoin, lbank, mexc, okx, xt | 2000 | 400 | 60000 |
