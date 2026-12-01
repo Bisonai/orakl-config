@@ -1,5 +1,6 @@
 {
   "name": "MBX-KRW",
+  "category": "crypto",
   "fetchInterval": 2000,
   "aggregateInterval": 400,
   "submitInterval": 15000,

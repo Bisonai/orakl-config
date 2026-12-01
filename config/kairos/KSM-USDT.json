@@ -1,5 +1,6 @@
 {
   "name": "KSM-USDT",
+  "category": "crypto",
   "fetchInterval": 2000,
   "aggregateInterval": 400,
   "submitInterval": 60000,

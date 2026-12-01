@@ -426,6 +426,7 @@ def update_or_make_config_file(config_folder_path, symbol, feeds):
     result = {}
     if not os.path.exists(config_folder_path+"/"+symbol+".json"):
         result["name"] = symbol
+        result["category"] = "crypto"  # generator only builds CEX crypto pairs
         result["fetchInterval"] = DEFAULT_FETCH_INTERVAL
         result["aggregateInterval"] = DEFAULT_AGGREGATE_INTERVAL
         result["submitInterval"] = DEFAULT_SUBMIT_INTERVAL
@@ -452,6 +453,7 @@ def replace_config_file(config_folder_path, symbol, feeds, unavailable_providers
     result = {}
     if not os.path.exists(config_folder_path+"/"+symbol+".json"):
         result["name"] = symbol
+        result["category"] = "crypto"  # generator only builds CEX crypto pairs
         result["fetchInterval"] = DEFAULT_FETCH_INTERVAL
         result["aggregateInterval"] = DEFAULT_AGGREGATE_INTERVAL
         result["submitInterval"] = DEFAULT_SUBMIT_INTERVAL

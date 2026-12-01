@@ -195,6 +195,20 @@ class ReplaceConfigTest(unittest.TestCase):
         self.assertEqual((out["fetchInterval"], out["aggregateInterval"], out["submitInterval"]), (1, 2, 3))
         self.assertEqual([x["name"] for x in out["feeds"]], ["bithumb-wss:WAVES-KRW"])
 
+    def test_keeps_category_and_sets_crypto_on_new_files(self):
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "SGD-USD.json"), "w") as f:
+                json.dump({"name": "SGD-USD", "category": "fx", "feeds": []}, f)
+            gc.replace_config_file(d, "SGD-USD", [])
+            gc.update_or_make_config_file(d, "SGD-USD", [])
+            with open(os.path.join(d, "SGD-USD.json")) as f:
+                self.assertEqual(json.load(f)["category"], "fx")
+            for fn in (gc.replace_config_file, gc.update_or_make_config_file):
+                name = "NEW%d-USDT" % id(fn)
+                fn(d, name, [gc.make_wss_object("binance", "new", "usdt")])
+                with open(os.path.join(d, name + ".json")) as f:
+                    self.assertEqual(json.load(f)["category"], "crypto")
+
 
 class LoadArgsTest(unittest.TestCase):
     def test_bool_flags_default_false(self):
