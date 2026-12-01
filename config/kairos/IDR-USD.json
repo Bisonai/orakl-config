@@ -1,5 +1,6 @@
 {
   "name": "IDR-USD",
+  "category": "fx",
   "fetchInterval": 10000,
   "aggregateInterval": 400,
   "submitInterval": 60000,

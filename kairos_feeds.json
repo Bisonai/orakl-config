@@ -1,6 +1,7 @@
 [
   {
     "name": "1INCH-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -137,6 +138,7 @@
   },
   {
     "name": "A-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -165,6 +167,7 @@
   },
   {
     "name": "AAVE-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -193,6 +196,7 @@
   },
   {
     "name": "ACH-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -293,6 +297,7 @@
   },
   {
     "name": "ADA-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -339,6 +344,7 @@
   },
   {
     "name": "ADA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -493,6 +499,7 @@
   },
   {
     "name": "AERO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -602,6 +609,7 @@
   },
   {
     "name": "AIOZ-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -675,6 +683,7 @@
   },
   {
     "name": "AKT-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -703,6 +712,7 @@
   },
   {
     "name": "ALGO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -830,6 +840,7 @@
   },
   {
     "name": "APT-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -867,6 +878,7 @@
   },
   {
     "name": "APT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1003,6 +1015,7 @@
   },
   {
     "name": "AR-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1112,6 +1125,7 @@
   },
   {
     "name": "ARB-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1140,6 +1154,7 @@
   },
   {
     "name": "ASTR-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1168,6 +1183,7 @@
   },
   {
     "name": "ATH-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1286,6 +1302,7 @@
   },
   {
     "name": "ATOM-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -1431,6 +1448,7 @@
   },
   {
     "name": "AUCTION-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1459,6 +1477,7 @@
   },
   {
     "name": "AVAX-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1496,6 +1515,7 @@
   },
   {
     "name": "AVAX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -1641,6 +1661,7 @@
   },
   {
     "name": "AVL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1669,6 +1690,7 @@
   },
   {
     "name": "AWE-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1697,6 +1719,7 @@
   },
   {
     "name": "AXL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1761,6 +1784,7 @@
   },
   {
     "name": "AXS-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1789,6 +1813,7 @@
   },
   {
     "name": "BABYDOGE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1881,6 +1906,7 @@
   },
   {
     "name": "BAT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -1999,6 +2025,7 @@
   },
   {
     "name": "BCH-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2036,6 +2063,7 @@
   },
   {
     "name": "BEAM-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2082,6 +2110,7 @@
   },
   {
     "name": "BERA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2200,6 +2229,7 @@
   },
   {
     "name": "BGB-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2237,6 +2267,7 @@
   },
   {
     "name": "BNB-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -2364,6 +2395,7 @@
   },
   {
     "name": "BONK-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2383,6 +2415,7 @@
   },
   {
     "name": "BONK-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2519,6 +2552,7 @@
   },
   {
     "name": "BORA-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -2547,6 +2581,7 @@
   },
   {
     "name": "BRETT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2638,6 +2673,7 @@
   },
   {
     "name": "BSV-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2666,6 +2702,7 @@
   },
   {
     "name": "BTC-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2712,6 +2749,7 @@
   },
   {
     "name": "BTC-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -2867,6 +2905,7 @@
   },
   {
     "name": "CAKE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -2985,6 +3024,7 @@
   },
   {
     "name": "CELO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3085,6 +3125,7 @@
   },
   {
     "name": "CFX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3194,6 +3235,7 @@
   },
   {
     "name": "CHF-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -3366,6 +3408,7 @@
   },
   {
     "name": "CHZ-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3394,6 +3437,7 @@
   },
   {
     "name": "CKB-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3485,6 +3529,7 @@
   },
   {
     "name": "COMP-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3621,6 +3666,7 @@
   },
   {
     "name": "CORE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3703,6 +3749,7 @@
   },
   {
     "name": "CRO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3794,6 +3841,7 @@
   },
   {
     "name": "CRV-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3921,6 +3969,7 @@
   },
   {
     "name": "CTC-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -3949,6 +3998,7 @@
   },
   {
     "name": "CVX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4040,6 +4090,7 @@
   },
   {
     "name": "DAI-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -4069,6 +4120,7 @@
   },
   {
     "name": "DASH-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4124,6 +4176,7 @@
   },
   {
     "name": "DEEP-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4215,6 +4268,7 @@
   },
   {
     "name": "DEXE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4288,6 +4342,7 @@
   },
   {
     "name": "DOGE-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4334,6 +4389,7 @@
   },
   {
     "name": "DOGE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -4470,6 +4526,7 @@
   },
   {
     "name": "DOT-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4498,6 +4555,7 @@
   },
   {
     "name": "DOT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -4634,6 +4692,7 @@
   },
   {
     "name": "DYDX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4752,6 +4811,7 @@
   },
   {
     "name": "EGLD-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4861,6 +4921,7 @@
   },
   {
     "name": "EIGEN-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -4988,6 +5049,7 @@
   },
   {
     "name": "ELIZAOS-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5016,6 +5078,7 @@
   },
   {
     "name": "ENA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5152,6 +5215,7 @@
   },
   {
     "name": "ENS-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5180,6 +5244,7 @@
   },
   {
     "name": "ETC-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5217,6 +5282,7 @@
   },
   {
     "name": "ETH-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5263,6 +5329,7 @@
   },
   {
     "name": "ETH-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -5437,6 +5504,7 @@
   },
   {
     "name": "EUR-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -5586,6 +5654,7 @@
   },
   {
     "name": "FARTCOIN-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5695,6 +5764,7 @@
   },
   {
     "name": "FDUSD-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5750,6 +5820,7 @@
   },
   {
     "name": "FIL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -5886,6 +5957,7 @@
   },
   {
     "name": "FLOKI-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6013,6 +6085,7 @@
   },
   {
     "name": "FLR-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6104,6 +6177,7 @@
   },
   {
     "name": "FORM-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6186,6 +6260,7 @@
   },
   {
     "name": "FTT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6277,6 +6352,7 @@
   },
   {
     "name": "GALA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6404,6 +6480,7 @@
   },
   {
     "name": "GAS-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6432,6 +6509,7 @@
   },
   {
     "name": "GBP-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -6615,6 +6693,7 @@
   },
   {
     "name": "GLM-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6643,6 +6722,7 @@
   },
   {
     "name": "GNO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6689,6 +6769,7 @@
   },
   {
     "name": "GRASS-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6789,6 +6870,7 @@
   },
   {
     "name": "GRND-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6817,6 +6899,7 @@
   },
   {
     "name": "GRND-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6836,6 +6919,7 @@
   },
   {
     "name": "GRT-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6864,6 +6948,7 @@
   },
   {
     "name": "GT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6910,6 +6995,7 @@
   },
   {
     "name": "HBAR-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -6956,6 +7042,7 @@
   },
   {
     "name": "HNT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7038,6 +7125,7 @@
   },
   {
     "name": "HOT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7102,6 +7190,7 @@
   },
   {
     "name": "HYPE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7202,6 +7291,7 @@
   },
   {
     "name": "IDR-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7283,6 +7373,7 @@
   },
   {
     "name": "IDRX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7323,6 +7414,7 @@
   },
   {
     "name": "IMX-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7351,6 +7443,7 @@
   },
   {
     "name": "INJ-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7478,6 +7571,7 @@
   },
   {
     "name": "IOTA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7569,6 +7663,7 @@
   },
   {
     "name": "IQ-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7597,6 +7692,7 @@
   },
   {
     "name": "JASMY-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -7715,6 +7811,7 @@
   },
   {
     "name": "JPY-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -7914,6 +8011,7 @@
   },
   {
     "name": "JST-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8005,6 +8103,7 @@
   },
   {
     "name": "JTO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8123,6 +8222,7 @@
   },
   {
     "name": "JUP-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8259,6 +8359,7 @@
   },
   {
     "name": "KAIA-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8305,6 +8406,7 @@
   },
   {
     "name": "KAIA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8423,6 +8525,7 @@
   },
   {
     "name": "KAITO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8523,6 +8626,7 @@
   },
   {
     "name": "KAS-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8632,6 +8736,7 @@
   },
   {
     "name": "KAVA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8741,6 +8846,7 @@
   },
   {
     "name": "KNC-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -8769,6 +8875,7 @@
   },
   {
     "name": "KRW-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -8983,6 +9090,7 @@
   },
   {
     "name": "KRWO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9015,6 +9123,7 @@
   },
   {
     "name": "KSM-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9142,6 +9251,7 @@
   },
   {
     "name": "LDO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9278,6 +9388,7 @@
   },
   {
     "name": "LINK-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9324,6 +9435,7 @@
   },
   {
     "name": "LPT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9442,6 +9554,7 @@
   },
   {
     "name": "LTC-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -9578,6 +9691,7 @@
   },
   {
     "name": "LUNC-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9696,6 +9810,7 @@
   },
   {
     "name": "MANA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9823,6 +9938,7 @@
   },
   {
     "name": "MASK-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9941,6 +10057,7 @@
   },
   {
     "name": "MBL-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -9969,6 +10086,7 @@
   },
   {
     "name": "MBX-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -9988,6 +10106,7 @@
   },
   {
     "name": "MED-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10016,6 +10135,7 @@
   },
   {
     "name": "MELANIA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10089,6 +10209,7 @@
   },
   {
     "name": "MINA-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10117,6 +10238,7 @@
   },
   {
     "name": "MINA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10226,6 +10348,7 @@
   },
   {
     "name": "MLK-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10254,6 +10377,7 @@
   },
   {
     "name": "MNT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10345,6 +10469,7 @@
   },
   {
     "name": "MORPHO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10463,6 +10588,7 @@
   },
   {
     "name": "MOVE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10572,6 +10698,7 @@
   },
   {
     "name": "MTL-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10600,6 +10727,7 @@
   },
   {
     "name": "MYR-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10698,6 +10826,7 @@
   },
   {
     "name": "NEAR-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10744,6 +10873,7 @@
   },
   {
     "name": "NEO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10853,6 +10983,7 @@
   },
   {
     "name": "NEXO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10926,6 +11057,7 @@
   },
   {
     "name": "NFT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -10999,6 +11131,7 @@
   },
   {
     "name": "NOT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11099,6 +11232,7 @@
   },
   {
     "name": "OKB-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11172,6 +11306,7 @@
   },
   {
     "name": "ONDO-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11218,6 +11353,7 @@
   },
   {
     "name": "ONDO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11345,6 +11481,7 @@
   },
   {
     "name": "ONG-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11373,6 +11510,7 @@
   },
   {
     "name": "OSMO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11437,6 +11575,7 @@
   },
   {
     "name": "PAXG-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -11528,6 +11667,7 @@
   },
   {
     "name": "PENDLE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11664,6 +11804,7 @@
   },
   {
     "name": "PENGU-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11800,6 +11941,7 @@
   },
   {
     "name": "PEPE-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -11846,6 +11988,7 @@
   },
   {
     "name": "PEPE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -11983,6 +12126,7 @@
   },
   {
     "name": "PER-KLAY",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -12003,6 +12147,7 @@
   },
   {
     "name": "PI-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12067,6 +12212,7 @@
   },
   {
     "name": "PNUT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12203,6 +12349,7 @@
   },
   {
     "name": "POL-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12240,6 +12387,7 @@
   },
   {
     "name": "POL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12376,6 +12524,7 @@
   },
   {
     "name": "POPCAT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12476,6 +12625,7 @@
   },
   {
     "name": "PYTH-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12504,6 +12654,7 @@
   },
   {
     "name": "PYUSD-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12595,6 +12746,7 @@
   },
   {
     "name": "QNT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12695,6 +12847,7 @@
   },
   {
     "name": "QTUM-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12795,6 +12948,7 @@
   },
   {
     "name": "RAY-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -12904,6 +13058,7 @@
   },
   {
     "name": "RENDER-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13031,6 +13186,7 @@
   },
   {
     "name": "RON-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13086,6 +13242,7 @@
   },
   {
     "name": "ROSE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13150,6 +13307,7 @@
   },
   {
     "name": "RSR-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13277,6 +13435,7 @@
   },
   {
     "name": "RUNE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13359,6 +13518,7 @@
   },
   {
     "name": "S-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13495,6 +13655,7 @@
   },
   {
     "name": "SAFE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13559,6 +13720,7 @@
   },
   {
     "name": "SAND-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13596,6 +13758,7 @@
   },
   {
     "name": "SAND-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13723,6 +13886,7 @@
   },
   {
     "name": "SEI-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13751,6 +13915,7 @@
   },
   {
     "name": "SEI-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13878,6 +14043,7 @@
   },
   {
     "name": "SFP-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -13933,6 +14099,7 @@
   },
   {
     "name": "SGD-USD",
+    "category": "fx",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14076,6 +14243,7 @@
   },
   {
     "name": "SHIB-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14122,6 +14290,7 @@
   },
   {
     "name": "SHIB-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -14259,6 +14428,7 @@
   },
   {
     "name": "SKY-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14368,6 +14538,7 @@
   },
   {
     "name": "SNT-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14396,6 +14567,7 @@
   },
   {
     "name": "SNX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14523,6 +14695,7 @@
   },
   {
     "name": "SOL-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14569,6 +14742,7 @@
   },
   {
     "name": "SOL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -14723,6 +14897,7 @@
   },
   {
     "name": "SONIC-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14823,6 +14998,7 @@
   },
   {
     "name": "SPX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14905,6 +15081,7 @@
   },
   {
     "name": "STRK-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14924,6 +15101,7 @@
   },
   {
     "name": "STX-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14952,6 +15130,7 @@
   },
   {
     "name": "SUI-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -14998,6 +15177,7 @@
   },
   {
     "name": "SUI-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15134,6 +15314,7 @@
   },
   {
     "name": "SUPER-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15207,6 +15388,7 @@
   },
   {
     "name": "TAO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15298,6 +15480,7 @@
   },
   {
     "name": "TFUEL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15344,6 +15527,7 @@
   },
   {
     "name": "THETA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15444,6 +15628,7 @@
   },
   {
     "name": "TIA-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15580,6 +15765,7 @@
   },
   {
     "name": "TRUMP-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15698,6 +15884,7 @@
   },
   {
     "name": "TRX-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15744,6 +15931,7 @@
   },
   {
     "name": "TRX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -15871,6 +16059,7 @@
   },
   {
     "name": "TUSD-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -15917,6 +16106,7 @@
   },
   {
     "name": "TWT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16008,6 +16198,7 @@
   },
   {
     "name": "UNI-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -16154,6 +16345,7 @@
   },
   {
     "name": "USDC-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -16291,6 +16483,7 @@
   },
   {
     "name": "USDE-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16346,6 +16539,7 @@
   },
   {
     "name": "USDT-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16392,6 +16586,7 @@
   },
   {
     "name": "USDT-USD",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16483,6 +16678,7 @@
   },
   {
     "name": "VET-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16592,6 +16788,7 @@
   },
   {
     "name": "VIRTUAL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16728,6 +16925,7 @@
   },
   {
     "name": "VTHO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16792,6 +16990,7 @@
   },
   {
     "name": "W-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16919,6 +17118,7 @@
   },
   {
     "name": "WALK-KAIA",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16939,6 +17139,7 @@
   },
   {
     "name": "WAVES-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -16967,6 +17168,7 @@
   },
   {
     "name": "WEMIX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -17031,6 +17233,7 @@
   },
   {
     "name": "WIF-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17167,6 +17370,7 @@
   },
   {
     "name": "WLD-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17213,6 +17417,7 @@
   },
   {
     "name": "WLD-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17340,6 +17545,7 @@
   },
   {
     "name": "XAUT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17476,6 +17682,7 @@
   },
   {
     "name": "XCH-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17540,6 +17747,7 @@
   },
   {
     "name": "XCN-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17604,6 +17812,7 @@
   },
   {
     "name": "XEC-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17632,6 +17841,7 @@
   },
   {
     "name": "XLM-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17678,6 +17888,7 @@
   },
   {
     "name": "XMR-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17715,6 +17926,7 @@
   },
   {
     "name": "XRP-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -17761,6 +17973,7 @@
   },
   {
     "name": "XRP-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -17915,6 +18128,7 @@
   },
   {
     "name": "XTZ-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18042,6 +18256,7 @@
   },
   {
     "name": "ZETA-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18070,6 +18285,7 @@
   },
   {
     "name": "ZIL-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18179,6 +18395,7 @@
   },
   {
     "name": "ZK-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18207,6 +18424,7 @@
   },
   {
     "name": "ZK-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18334,6 +18552,7 @@
   },
   {
     "name": "ZKJ-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18380,6 +18599,7 @@
   },
   {
     "name": "ZP-KAIA",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -18400,6 +18620,7 @@
   },
   {
     "name": "ZRO-KRW",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18428,6 +18649,7 @@
   },
   {
     "name": "ZRO-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18564,6 +18786,7 @@
   },
   {
     "name": "ZRX-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18673,6 +18896,7 @@
   },
   {
     "name": "STKAIA-KAIA",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18705,6 +18929,7 @@
   },
   {
     "name": "EARNUSDT-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18724,6 +18949,7 @@
   },
   {
     "name": "IDRP-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18743,6 +18969,7 @@
   },
   {
     "name": "JPYC-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18788,6 +19015,7 @@
   },
   {
     "name": "MYRC-USDT",
+    "category": "crypto",
     "fetchInterval": 2000,
     "aggregateInterval": 400,
     "submitInterval": 60000,
@@ -18807,6 +19035,7 @@
   },
   {
     "name": "AAPL-USD",
+    "category": "equity",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -18848,6 +19077,7 @@
   },
   {
     "name": "AMZN-USD",
+    "category": "equity",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -18889,6 +19119,7 @@
   },
   {
     "name": "GOOGL-USD",
+    "category": "equity",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -18930,6 +19161,7 @@
   },
   {
     "name": "META-USD",
+    "category": "equity",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -18971,6 +19203,7 @@
   },
   {
     "name": "MSFT-USD",
+    "category": "equity",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -19012,6 +19245,7 @@
   },
   {
     "name": "NVDA-USD",
+    "category": "equity",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
@@ -19053,6 +19287,7 @@
   },
   {
     "name": "TSLA-USD",
+    "category": "equity",
     "fetchInterval": 10000,
     "aggregateInterval": 400,
     "submitInterval": 15000,
