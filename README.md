@@ -269,7 +269,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 
 ## Kairos
 
-235 pairs, 1753 feeds.
+235 pairs, 1749 feeds.
 
 | pair | sources | fetchInterval | aggregateInterval | submitInterval |
 | --- | --- | ---: | ---: | ---: |
@@ -316,7 +316,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [CAKE-USDT](config/kairos/CAKE-USDT.json) | binance, bingx, bitget, btse, bybit, gateio, huobi, kucoin, lbank, mexc, orangex, xt | 2000 | 400 | 60000 |
 | [CELO-USDT](config/kairos/CELO-USDT.json) | binance, bitget, bybit, gateio, huobi, kucoin, lbank, mexc, okx, xt | 2000 | 400 | 60000 |
 | [CFX-USDT](config/kairos/CFX-USDT.json) | binance, bingx, bitget, gateio, huobi, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 60000 |
-| [CHF-USD](config/kairos/CHF-USD.json) | gaitamecom, linefx, minfx, swissquote, Yahoo | 10000 | 400 | 15000 |
+| [CHF-USD](config/kairos/CHF-USD.json) | linefx, minfx, swissquote, Yahoo | 10000 | 400 | 15000 |
 | [CHZ-KRW](config/kairos/CHZ-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [CKB-USDT](config/kairos/CKB-USDT.json) | binance, bingx, bitget, gateio, kucoin, lbank, mexc, orangex, xt | 2000 | 400 | 60000 |
 | [COMP-USDT](config/kairos/COMP-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 60000 |
@@ -343,7 +343,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [ETC-KRW](config/kairos/ETC-KRW.json) | bithumb, coinone, upbit | 2000 | 400 | 60000 |
 | [ETH-KRW](config/kairos/ETH-KRW.json) | bithumb, coinone, korbit, upbit | 2000 | 400 | 60000 |
 | [ETH-USDT](config/kairos/ETH-USDT.json) | binance, bingx, bitget, bitstamp, btse, bybit, coinbase, crypto, gateio, huobi, kraken, kucoin, lbank, okx, orangex, UniswapV3, xt | 2000 | 400 | 15000 |
-| [EUR-USD](config/kairos/EUR-USD.json) | gaitamecom, gmo, linefx, minfx, swissquote | 10000 | 400 | 15000 |
+| [EUR-USD](config/kairos/EUR-USD.json) | gmo, linefx, minfx, swissquote | 10000 | 400 | 15000 |
 | [FARTCOIN-USDT](config/kairos/FARTCOIN-USDT.json) | bingx, bitget, btse, gateio, huobi, kraken, kucoin, lbank, mexc, orangex, xt | 2000 | 400 | 60000 |
 | [FDUSD-USDT](config/kairos/FDUSD-USDT.json) | binance, bingx, gateio, mexc, xt | 2000 | 400 | 60000 |
 | [FIL-USDT](config/kairos/FIL-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 60000 |
@@ -353,7 +353,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [FTT-USDT](config/kairos/FTT-USDT.json) | binance, bingx, bybit, gateio, huobi, kucoin, lbank, mexc, orangex | 2000 | 400 | 60000 |
 | [GALA-USDT](config/kairos/GALA-USDT.json) | binance, bingx, bitget, btse, bybit, crypto, gateio, huobi, lbank, mexc, okx, orangex, xt | 2000 | 400 | 60000 |
 | [GAS-KRW](config/kairos/GAS-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
-| [GBP-USD](config/kairos/GBP-USD.json) | gaitamecom, gmo, linefx, minfx, swissquote, Yahoo | 10000 | 400 | 15000 |
+| [GBP-USD](config/kairos/GBP-USD.json) | gmo, linefx, minfx, swissquote, Yahoo | 10000 | 400 | 15000 |
 | [GLM-KRW](config/kairos/GLM-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [GNO-USDT](config/kairos/GNO-USDT.json) | binance, gateio, huobi, mexc | 2000 | 400 | 60000 |
 | [GOOGL-USD](config/kairos/GOOGL-USD.json) | Yahoo | 10000 | 400 | 15000 |
@@ -374,7 +374,7 @@ See [`script/README.md`](script/README.md) for the scripts that generate the bun
 | [IOTA-USDT](config/kairos/IOTA-USDT.json) | binance, bingx, gateio, huobi, kucoin, lbank, mexc, okx, xt | 2000 | 400 | 60000 |
 | [IQ-KRW](config/kairos/IQ-KRW.json) | bithumb, upbit | 2000 | 400 | 60000 |
 | [JASMY-USDT](config/kairos/JASMY-USDT.json) | binance, bingx, bitget, bybit, crypto, gateio, huobi, kucoin, lbank, mexc, orangex, xt | 2000 | 400 | 60000 |
-| [JPY-USD](config/kairos/JPY-USD.json) | gaitamecom, gmo, linefx, minfx, swissquote, Yahoo | 10000 | 400 | 15000 |
+| [JPY-USD](config/kairos/JPY-USD.json) | gmo, linefx, minfx, swissquote, Yahoo | 10000 | 400 | 15000 |
 | [JPYC-USDT](config/kairos/JPYC-USDT.json) | UniswapV4 | 2000 | 400 | 60000 |
 | [JST-USDT](config/kairos/JST-USDT.json) | binance, bitget, bybit, gateio, huobi, kucoin, lbank, mexc, orangex | 2000 | 400 | 60000 |
 | [JTO-USDT](config/kairos/JTO-USDT.json) | binance, bingx, bitget, btse, bybit, gateio, kucoin, lbank, mexc, okx, orangex, xt | 2000 | 400 | 60000 |

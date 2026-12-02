@@ -82,38 +82,6 @@
       }
     },
     {
-      "name": "gaitamecom:GBP-USD",
-      "definition": {
-        "url": "https://navi.gaitame.com/v3/info/prices/rate",
-        "headers": {
-          "Content-Type": "application/json"
-        },
-        "method": "GET",
-        "reducers": [
-          {
-            "function": "PARSE",
-            "args": [
-              "data"
-            ]
-          },
-          {
-            "function": "FIND",
-            "args": {
-              "key": "pair",
-              "value": "GBPUSD"
-            }
-          },
-          {
-            "function": "MEAN",
-            "args": [
-              "bid",
-              "ask"
-            ]
-          }
-        ]
-      }
-    },
-    {
       "name": "minfx:GBP-USD",
       "definition": {
         "url": "https://min-fx.jp/marketdata/ratedatamodule.php",
