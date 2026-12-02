@@ -3283,37 +3283,6 @@
         }
       },
       {
-        "name": "gaitamecom:CHF-USD",
-        "definition": {
-          "url": "https://navi.gaitame.com/v3/info/prices/rate",
-          "headers": {
-            "Content-Type": "application/json"
-          },
-          "method": "GET",
-          "reducers": [
-            {
-              "function": "PARSE",
-              "args": ["data"]
-            },
-            {
-              "function": "FIND",
-              "args": {
-                "key": "pair",
-                "value": "USDCHF"
-              }
-            },
-            {
-              "function": "MEAN",
-              "args": ["bid", "ask"]
-            },
-            {
-              "function": "DIVFROM",
-              "args": 1
-            }
-          ]
-        }
-      },
-      {
         "name": "minfx:CHF-USD",
         "definition": {
           "url": "https://min-fx.jp/marketdata/ratedatamodule.php",
@@ -5545,33 +5514,6 @@
         }
       },
       {
-        "name": "gaitamecom:EUR-USD",
-        "definition": {
-          "url": "https://navi.gaitame.com/v3/info/prices/rate",
-          "headers": {
-            "Content-Type": "application/json"
-          },
-          "method": "GET",
-          "reducers": [
-            {
-              "function": "PARSE",
-              "args": ["data"]
-            },
-            {
-              "function": "FIND",
-              "args": {
-                "key": "pair",
-                "value": "EURUSD"
-              }
-            },
-            {
-              "function": "MEAN",
-              "args": ["bid", "ask"]
-            }
-          ]
-        }
-      },
-      {
         "name": "minfx:EUR-USD",
         "definition": {
           "url": "https://min-fx.jp/marketdata/ratedatamodule.php",
@@ -6582,33 +6524,6 @@
               "args": {
                 "key": "symbol",
                 "value": "GBP_USD"
-              }
-            },
-            {
-              "function": "MEAN",
-              "args": ["bid", "ask"]
-            }
-          ]
-        }
-      },
-      {
-        "name": "gaitamecom:GBP-USD",
-        "definition": {
-          "url": "https://navi.gaitame.com/v3/info/prices/rate",
-          "headers": {
-            "Content-Type": "application/json"
-          },
-          "method": "GET",
-          "reducers": [
-            {
-              "function": "PARSE",
-              "args": ["data"]
-            },
-            {
-              "function": "FIND",
-              "args": {
-                "key": "pair",
-                "value": "GBPUSD"
               }
             },
             {
@@ -7886,37 +7801,6 @@
               "args": {
                 "key": "symbol",
                 "value": "USD_JPY"
-              }
-            },
-            {
-              "function": "MEAN",
-              "args": ["bid", "ask"]
-            },
-            {
-              "function": "DIVFROM",
-              "args": 1
-            }
-          ]
-        }
-      },
-      {
-        "name": "gaitamecom:JPY-USD",
-        "definition": {
-          "url": "https://navi.gaitame.com/v3/info/prices/rate",
-          "headers": {
-            "Content-Type": "application/json"
-          },
-          "method": "GET",
-          "reducers": [
-            {
-              "function": "PARSE",
-              "args": ["data"]
-            },
-            {
-              "function": "FIND",
-              "args": {
-                "key": "pair",
-                "value": "USDJPY"
               }
             },
             {
