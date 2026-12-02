@@ -1,5 +1,6 @@
 {
   "name": "JPY-USD",
+  "category": "fx",
   "fetchInterval": 10000,
   "aggregateInterval": 400,
   "submitInterval": 15000,
