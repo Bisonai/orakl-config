@@ -1,5 +1,6 @@
 {
   "name": "ZP-KAIA",
+  "category": "crypto",
   "fetchInterval": 2000,
   "aggregateInterval": 400,
   "submitInterval": 15000,
